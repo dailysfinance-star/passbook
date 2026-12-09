@@ -1,6 +1,6 @@
 {
   "id": "/passbook/",
-  "name": "Passbook — Daily Finance",
+  "name": "Passbook — Finance Pro",
   "short_name": "Passbook",
   "description": "Your live passbook for chit, loan and EMI accounts: dues, payments, receipts and UPI pay — all your providers in one app",
   "start_url": "./?app=c",
@@ -41,6 +41,12 @@
       "type": "image/jpeg",
       "form_factor": "narrow",
       "label": "Your live passbook — dues, payments and UPI pay"
+    }
+  ],
+  "related_applications": [
+    {
+      "platform": "webapp",
+      "url": "https://dailysfinance-star.github.io/passbook/customer.webmanifest"
     }
   ]
 }
